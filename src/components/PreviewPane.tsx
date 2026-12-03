@@ -346,7 +346,7 @@ export function PreviewPane({
           ) : svg ? (
             <div
               ref={contentRef}
-              className={`preview-svg origin-top-left will-change-transform ${
+              className={`preview-svg origin-top-left ${
                 rendering ? "opacity-60" : "opacity-100"
               }`}
               style={{
